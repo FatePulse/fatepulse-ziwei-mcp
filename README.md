@@ -6,7 +6,7 @@
 
 Zi Wei Dou Shu (紫微斗數) MCP server for Claude, Cursor, Codex and other MCP clients.
 
-Returns 12 palaces, major/minor stars, brightness, birth-year four transformations, decade limits and pattern detection. Charts are computed by the FatePulse cloud engine so school rules and brightness calibrations stay current.
+Returns 12 palaces, major/minor stars, brightness, birth-year four transformations, decade limits and pattern detection. Charts are computed by the FatePulse cloud engine so school rules and brightness calibrations stay current. Anonymous calls return a free preview; set `FATEPULSE_API_KEY` to unlock the full chart, patterns and life-palace summary.
 
 ## Install
 
@@ -72,6 +72,8 @@ export FATEPULSE_API_BASE="https://fatepulse.vip/api"
 export FATEPULSE_API_KEY="optional-token"
 ```
 
+Without `FATEPULSE_API_KEY`, the cloud tool returns a free preview (`preview: true`, plus `locked` fields and upgrade URL). Full AI interpretations are available at [fatepulse.vip](https://fatepulse.vip?utm_source=github&utm_medium=referral&utm_campaign=ziwei_mcp_readme).
+
 ## Agent Skill
 
 ```txt
@@ -104,7 +106,7 @@ API contract: [`docs/API-CONTRACT.md`](docs/API-CONTRACT.md)
 
 **讓 AI Agent 直接排紫微斗數盤。**
 
-提供十二宮、主輔星、星曜亮度、生年四化、大限與格局分析，由 FatePulse 雲端引擎即時計算；本倉庫包含 MCP 客戶端、Skill 與口徑文檔。
+提供十二宮、主輔星、星曜亮度、生年四化、大限與格局分析，由 FatePulse 雲端引擎即時計算；匿名調用返回免費預覽，配置 `FATEPULSE_API_KEY` 解鎖完整命盤、格局與命宮摘要。本倉庫包含 MCP 客戶端、Skill 與口徑文檔。
 
 ```bash
 npx -y @fatepulse/ziwei-mcp
