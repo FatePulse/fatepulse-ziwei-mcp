@@ -1,6 +1,7 @@
 {
   "name": "@fatepulse/ziwei-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.fatepulse/fatepulse-ziwei-mcp",
   "description": "FatePulse Zi Wei Dou Shu MCP: twelve palaces, stars, brightness, four transformations, decade limits and patterns via FatePulse cloud.",
   "type": "module",
   "license": "MIT",

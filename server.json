@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.fatepulse/fatepulse-ziwei-mcp",
+  "title": "FatePulse Zi Wei Dou Shu MCP",
+  "description": "FatePulse Zi Wei Dou Shu MCP: twelve palaces, stars, four transformations and patterns.",
+  "websiteUrl": "https://fatepulse.vip/open-source/",
+  "repository": {
+    "url": "https://github.com/FatePulse/fatepulse-ziwei-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@fatepulse/ziwei-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
