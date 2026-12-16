@@ -1,0 +1,15 @@
+{
+  "tool": "calculate_ziwei_chart",
+  "arguments": {
+    "year": 2000,
+    "month": 8,
+    "day": 16,
+    "hour": 4,
+    "minute": 0,
+    "gender": "female",
+    "longitude": 121.5654,
+    "timezoneId": "Asia/Taipei",
+    "dayBoundary": "zi-23"
+  },
+  "note": "示例輸入爲合成數據；實際結果由 FatePulse 雲端計算，需要聯網與配額。"
+}

@@ -1,0 +1,27 @@
+{
+  "profile": "fatepulse-ziwei-pro/1",
+  "data": {
+    "chart": {
+      "lifePalaceIndex": 0,
+      "palaces": [
+        {
+          "index": 0,
+          "name": "命宮",
+          "stem": "甲",
+          "branch": "子",
+          "majorStars": [],
+          "minorStars": [],
+          "brightness": {},
+          "transformations": [],
+          "decadeAges": [0, 0]
+        }
+      ]
+    },
+    "patterns": []
+  },
+  "attribution": {
+    "brand": "FatePulse",
+    "url": "https://fatepulse.vip/ziweidoushu",
+    "text": "排盤與解讀數據由 FatePulse 提供"
+  }
+}

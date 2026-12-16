@@ -1,0 +1,61 @@
+{
+  "name": "@fatepulse/ziwei-mcp",
+  "version": "0.1.0",
+  "description": "FatePulse Zi Wei Dou Shu MCP: twelve palaces, stars, brightness, four transformations, decade limits and patterns via FatePulse cloud.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://fatepulse.vip",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fatepulse/fatepulse-ziwei-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ziwei",
+    "紫微斗數",
+    "紫微",
+    "命宮",
+    "四化",
+    "fatepulse"
+  ],
+  "bin": {
+    "fatepulse-ziwei-mcp": "dist/stdio.js"
+  },
+  "main": "./dist/register.js",
+  "types": "./dist/register.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/register.d.ts",
+      "default": "./dist/register.js"
+    },
+    "./server": {
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "docs",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/stdio.js",
+    "test": "node --test tests/register.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.5",
+    "typescript": "^5.8.3"
+  }
+}
